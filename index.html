@@ -483,165 +483,59 @@ footer .stripes i{background:var(--white)}
   <div class="wrap">
     <div class="rule"></div>
     <h2>Creator roster</h2>
-    <p class="lede">The 13 creators who have expressed interest and been shortlisted, split across AEC and PD&amp;M with channel, region, reach and a line on why each one fits. Kept wider than the core six so we have room if schedules shift. Filter by vertical to look at one at a time. This mirrors the creator shortlist sheet.</p>
+    <p class="lede">The current roster, grouped by where each creator is in contracting. Confirmed means a contract is signed or out, final stages are in negotiation, in comms is still in conversation, and standby is held pending an HP decision.</p>
 
-    <div class="filters">
-      <div class="flabel">Vertical</div>
-      <div class="chips" id="catchips">
-        <button class="chip on" data-cat="all">All</button>
-        <button class="chip" data-cat="PD&amp;M">PD&amp;M</button>
-        <button class="chip" data-cat="AEC">AEC</button>
-      </div>
-      <div class="fcount" id="count"></div>
+    <div class="subhead" style="color:var(--green)">CONFIRMED <span style="color:var(--ink-60);font-weight:400">3</span></div>
+    <div class="grid">
+      <article class="card c-aec"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>SketchUp School</h3><span class="badge aec">AEC</span></div>
+        <div class="rationale">Alex Oliver. Contract signed.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@SketchUpSchool" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
+
+      <article class="card c-pdm"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>Jeremy Fielding</h3><span class="badge pdm">PD&amp;M</span></div>
+        <div class="rationale">Confirmed, contract out.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@Jeremy_Fielding" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
+
+      <article class="card c-pdm"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>James Bruton</h3><span class="badge pdm">PD&amp;M</span></div>
+        <div class="rationale">Confirmed, contract out.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@jamesbruton" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
     </div>
 
-    <div class="grid" id="grid">
+    <div class="subhead" style="color:var(--blue)">FINAL STAGES <span style="color:var(--ink-60);font-weight:400">3</span></div>
+    <div class="grid">
+      <article class="card c-pdm"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>Xyla Foxlin</h3><span class="badge pdm">PD&amp;M</span></div>
+        <div class="rationale">Terms agreed with her agent, contract to follow.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@xylafoxlin" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
 
-      <article class="card c-pdm" data-cat="PD&amp;M">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Danny Lum</h3><span class="badge pdm">PD&amp;M</span></div>
-          <div class="region">US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">412K</div></div><div><div class="k">Engagement</div><div class="v">n/a</div></div></div>
-          <div class="rationale">Maker and creative engineer who builds physical products on camera. His workflow is CAD and software driven, making an HP workstation integration feel native. Active posting with a loyal maker audience that cares about the tools behind the build.</div>
-          <div class="plats"><b>Also on:</b> Patreon, Discord, own site, second channel</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@dannylumcreative" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
+      <article class="card c-pdm"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>Two Bit da Vinci (Ricky Roy)</h3><span class="badge pdm">PD&amp;M</span></div>
+        <div class="rationale">In negotiation, pending HP's confirmation over Ryan.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@TwoBitDaVinci/videos" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
 
-      <article class="card c-pdm" data-cat="PD&amp;M">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Xyla Foxlin</h3><span class="badge pdm">PD&amp;M</span></div>
-          <div class="region">US, Los Angeles CA</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">604K</div></div><div><div class="k">Engagement</div><div class="v">~48%</div></div></div>
-          <div class="rationale">Female engineer and maker who designs and fabricates real products on screen. A ~48% engagement rate signals deep engagement, and she is a rare female voice in the maker and engineering space. An HP workstation slots naturally into her design to prototype workflow.</div>
-          <div class="plats"><b>Also on:</b> Instagram, TikTok</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@xylafoxlin" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-pdm" data-cat="PD&amp;M">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>James Bruton</h3><span class="badge pdm">PD&amp;M</span></div>
-          <div class="region">UK and US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">170K+</div></div><div><div class="k">Engagement</div><div class="v">~16%</div></div></div>
-          <div class="rationale">Former toy designer turned robotics maker who builds robots, Iron Man suits and 3D printed mechanisms. Content is compute intensive across CAD, 3D printing and CNC. UK based but with strong US viewership, and projects that visibly demand serious processing power.</div>
-          <div class="plats"><b>Also on:</b> Instagram, TikTok</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@jamesbruton" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-pdm" data-cat="PD&amp;M">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Simone Giertz</h3><span class="badge pdm">PD&amp;M</span></div>
-          <div class="region">US, Los Angeles CA</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">1.4M</div></div><div><div class="k">Engagement</div><div class="v">~35%</div></div></div>
-          <div class="rationale">Inventor and maker with massive crossover appeal. Builds real products such as Truckla and the Yetch Store brand, and her audience watches the full design to build journey. An HP workstation in her workshop feels organic, and she adds star power and female representation.</div>
-          <div class="plats"><b>Also on:</b> Instagram, own e-commerce (Yetch Store)</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@simonegiertz" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-pdm" data-cat="PD&amp;M">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Jeremy Fielding</h3><span class="badge pdm">PD&amp;M</span></div>
-          <div class="region">US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">1.26M</div></div><div><div class="k">Engagement</div><div class="v">~40%</div></div></div>
-          <div class="rationale">Mechanical engineer focused on motors, robotics and mechanical design. Every video is hands on engineering, and his audience is tool obsessed, often asking what hardware you run. One of the most natural HP workstation fits on the list.</div>
-          <div class="plats"><b>Also on:</b> Instagram, TikTok</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@Jeremy_Fielding" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-pdm" data-cat="PD&amp;M">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>CG Geek (Steve Lund)</h3><span class="badge pdm">PD&amp;M</span></div>
-          <div class="region">US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">1.15M</div></div><div><div class="k">Engagement</div><div class="v">36%</div></div></div>
-          <div class="rationale">Blender and 3D artist creating photorealistic environments and archviz. The work is GPU and CPU intensive, so rendering is his audience's daily bottleneck. A render benchmark on an HP ZBook is content viewers genuinely want.</div>
-          <div class="plats"><b>Also on:</b> Patreon, Discord, X, Instagram, ArtStation</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@CGGeek" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>30X40 Design Workshop</h3><span class="badge aec">AEC</span></div>
-          <div class="region">Eric Reinholdt &middot; US, Mount Desert Island ME</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">1.2M</div></div><div><div class="k">Engagement</div><div class="v">~22%</div></div></div>
-          <div class="rationale">Practising architect documenting a real design process, from sketches to CAD to construction. The audience is architects and students who care about workflow tools, which makes him the credibility anchor for the AEC vertical.</div>
-          <div class="plats"><b>Also on:</b> own courses, templates, book series</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@30by40" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Archi Hacks</h3><span class="badge aec">AEC</span></div>
-          <div class="region">US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">102K</div></div><div><div class="k">Engagement</div><div class="v">3.29%</div></div></div>
-          <div class="rationale">Former OMA and BIG architect teaching Rhino, Grasshopper and archviz workflows. A small but highly targeted AEC audience, the professionals and students who actually spec workstations. The content is literally how I run this software, so HP integration writes itself.</div>
-          <div class="plats"><b>Also on:</b> Instagram, Facebook, X, LinkedIn, Reddit</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@ArchiHacks" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Stewart Hicks</h3><span class="badge aec">AEC</span></div>
-          <div class="region">US, Chicago IL</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">706K</div></div><div><div class="k">Engagement</div><div class="v">~90%</div></div></div>
-          <div class="rationale">Associate Professor of Architecture at UIC, with high credibility in AEC and strong engagement. A workstation endorsement from a working academic architect carries real weight with professionals and students. A credibility anchor.</div>
-          <div class="plats"><b>Also on:</b> Instagram, X, podcast</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@stewarthicks" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Practical Engineering</h3><span class="badge aec">AEC</span></div>
-          <div class="region">Grady Hillhouse &middot; US, San Antonio TX</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">4.8M</div></div><div><div class="k">Engagement</div><div class="v">~47%</div></div></div>
-          <div class="rationale">Civil engineer and author explaining infrastructure, from bridges to dams to buildings. A premier AEC educator with massive reach. Above the 2M subscriber cap, but the AEC alignment is unmatched and his credibility makes any hardware recommendation highly trusted.</div>
-          <div class="plats"><b>Also on:</b> books (author), Nebula</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@PracticalEngineeringChannel" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>The SketchUp Essentials</h3><span class="badge aec">AEC</span></div>
-          <div class="region">US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">612K</div></div><div><div class="k">Engagement</div><div class="v">3.39%</div></div></div>
-          <div class="rationale">SketchUp tutorial specialist posting every two to four days, the most consistent upload schedule in AEC. Every video is screen recorded software workflow, so an HP workstation running SketchUp smoothly is exactly what his audience wants to see. Actively invites sponsors.</div>
-          <div class="plats"><b>Also on:</b> to confirm</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@Thesketchupessentials" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>SketchUp School</h3><span class="badge aec">AEC</span></div>
-          <div class="region">US</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">311K</div></div><div><div class="k">Engagement</div><div class="v">~3 to 5%</div></div></div>
-          <div class="rationale">Professional SketchUp educator reactivated in 2026 with videos pulling 10K to 346K views. Teaches pro grade 3D modelling to architects and designers. An HP workstation fits naturally into tutorial content showing real software performance.</div>
-          <div class="plats"><b>Also on:</b> to confirm</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@SketchUpSchool" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
-      <article class="card c-aec" data-cat="AEC">
-        <div class="bar"></div><div class="card-in">
-          <div class="card-top"><h3>Visbeen Architects</h3><span class="badge aec">AEC</span></div>
-          <div class="region">US, Miami</div>
-          <div class="stat"><div><div class="k">Subscribers</div><div class="v">70.4K</div></div><div><div class="k">Engagement</div><div class="v">~5 to 8%</div></div></div>
-          <div class="rationale">Award winning architect and firm principal who hand sketches and designs homes on camera. A smaller audience but highly credible, with real client projects from concept to construction. An HP workstation fits his actual professional workflow and adds authenticity larger channels cannot match.</div>
-          <div class="plats"><b>Also on:</b> to confirm</div>
-        </div>
-        <div class="card-foot"><a class="yt" href="https://www.youtube.com/@visbeenarchitectsinc" target="_blank" rel="noopener">Open YouTube channel</a></div>
-      </article>
-
+      <article class="card c-aec"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>Belinda Carr</h3><span class="badge aec">AEC</span></div>
+        <div class="rationale">Advanced talks, strong content ideas already shared.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@BelindaCarr/videos" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
     </div>
-    <div class="empty hidden" id="empty">No creators in that vertical.</div>
+
+    <div class="subhead" style="color:var(--storm)">IN COMMS <span style="color:var(--ink-60);font-weight:400">1</span></div>
+    <div class="grid">
+      <article class="card c-aec"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>Dami Lee</h3><span class="badge aec">AEC</span></div>
+        <div class="rationale">Engaged, though her team are proposing a segment within an existing video rather than dedicated content.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@DamiLeeArch" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
+    </div>
+
+    <div class="subhead" style="color:var(--ink-60)">ON STANDBY <span style="color:var(--ink-60);font-weight:400">1</span></div>
+    <div class="grid">
+      <article class="card c-pdm"><div class="bar"></div><div class="card-in">
+        <div class="card-top"><h3>Ziroth (Ryan Inis)</h3><span class="badge pdm">PD&amp;M</span></div>
+        <div class="rationale">Held pending HP's decision between him and Ricky.</div>
+      </div><div class="card-foot"><a class="yt" href="https://www.youtube.com/@ZirothTech" target="_blank" rel="noopener">Open YouTube channel</a></div></article>
+    </div>
   </div>
 </section>
 
@@ -652,7 +546,7 @@ footer .stripes i{background:var(--white)}
     <h2>Essential documents</h2>
     <p class="lede">The live working documents for the campaign, all in one place. Open any of them below. These are the current versions, so always work from here.</p>
     <div class="docs">
-      <a class="doc" href="https://docs.google.com/presentation/d/1irHiLcvsDx5QCTK2WNcBV7V-rTpOaE_56h9P2N6JNCA/edit" target="_blank" rel="noopener">
+      <a class="doc" href="https://docs.google.com/presentation/d/1vS04MBvneti7-z3MN-ToWX7LdjOSz746v-2Yn9EEN_A/edit" target="_blank" rel="noopener">
         <span class="dtype">GOOGLE SLIDES</span>
         <h3>Creator brief</h3>
         <p>What we shared with creators before they came on board. Covers the campaign, the two audiences, what we are asking for and how the partnership works.</p>
@@ -664,7 +558,7 @@ footer .stripes i{background:var(--white)}
         <p>The 13 shortlisted creators across AEC and PD&amp;M, with channel, region, reach, multichannel presence and the reason each one fits. The annotated version.</p>
         <span class="open"><span class="ic"></span>Open document</span>
       </a>
-      <a class="doc" href="https://docs.google.com/presentation/d/1XaSztgc7keb3xLggLBwrha4akG8KVluIonqIQsg2YR0/edit" target="_blank" rel="noopener">
+      <a class="doc" href="https://docs.google.com/presentation/d/1XnqfGPwz_mknAuFse3BtA9ETZ1jWr1GwXsJYu3iS0uI/edit" target="_blank" rel="noopener">
         <span class="dtype">GOOGLE SLIDES</span>
         <h3>Creative approach and asset delivery</h3>
         <p>The narrative running through the campaign and how the individual pieces come together into the assets you keep, including the extended organic content brief by vertical.</p>
@@ -813,28 +707,7 @@ sbLinks.forEach(function(a){
   });
 });
 
-/* ---------------- roster filter ---------------- */
-var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
-var countEl = document.getElementById('count');
-var emptyEl = document.getElementById('empty');
-function filterCat(cat){
-  var shown = 0;
-  cards.forEach(function(c){
-    var match = cat === 'all' || c.getAttribute('data-cat') === cat;
-    c.classList.toggle('hidden', !match);
-    if(match) shown++;
-  });
-  countEl.textContent = shown + ' of ' + cards.length + ' shown';
-  emptyEl.classList.toggle('hidden', shown > 0);
-}
-document.getElementById('catchips').addEventListener('click', function(e){
-  var chip = e.target.closest('.chip');
-  if(!chip) return;
-  this.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
-  chip.classList.add('on');
-  filterCat(chip.getAttribute('data-cat'));
-});
-filterCat('all');
+
 spy();
 </script>
 </body>
